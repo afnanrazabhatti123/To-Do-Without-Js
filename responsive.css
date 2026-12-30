@@ -1,0 +1,26 @@
+@media (max-width: 600px) {
+  body {
+    padding: 20px 12px;
+  }
+  h1 {
+    font-size: 1.8rem;
+  }
+  .add-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .filters button {
+    flex: 1;
+  }
+  .task {
+    flex-wrap: wrap;
+    padding: 14px;
+  }
+  .info {
+    min-width: 0;
+  }
+  .actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}
