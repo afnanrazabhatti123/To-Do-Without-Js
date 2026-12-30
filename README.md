@@ -22,9 +22,10 @@
 ```
 todo-application/
 ├── index.html
-├── css/
-│   ├── style.css
-│   └── responsive.css
+├── part1.html
+├── part2.html
+├── style.css
+├── responsive.css
 └── README.md
 ```
 
